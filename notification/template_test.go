@@ -140,3 +140,48 @@ func TestRenderDestroyedEventWithNullDeletedBy(t *testing.T) {
 		})
 	}
 }
+
+// TestRenderChatMessageTrashedWithNullDeleter 校验删除人为空时聊天消息删除事件仍可正常渲染：
+// Discourse 可能不记录删除人（deleted_by_id 为 null），模板不能因此中断整条通知。
+func TestRenderChatMessageTrashedWithNullDeleter(t *testing.T) {
+	header := event.Discourse{
+		Instance:  "https://www.xuxiaowei.com.cn",
+		EventId:   "31902",
+		EventType: "chat_message",
+		Event:     "chat_message_trashed",
+	}
+	data := map[string]interface{}{
+		"channel": map[string]interface{}{
+			"id":                8,
+			"title":             "Test",
+			"chatable_url":      "/c/discourse/12",
+			"status":            "open",
+			"memberships_count": 2,
+			"chatable_type":     "Category",
+		},
+		"message": map[string]interface{}{
+			"id":            54,
+			"message":       "待删除的聊天消息",
+			"excerpt":       "待删除的聊天消息",
+			"cooked":        "<p>待删除的聊天消息</p>",
+			"created_at":    "2026-11-09T11:34:01Z",
+			"deleted_at":    nil,
+			"deleted_by_id": nil,
+			"user":          map[string]interface{}{"id": 268, "username": "fuyang", "name": "fuyang"},
+		},
+	}
+
+	out, err := renderTemplate(event.TemplateMap[event.ChatMessageTrashed], header, data)
+	if err != nil {
+		t.Fatalf("render chat_message_trashed with null deleter: %v", err)
+	}
+	if strings.Contains(out, "**删除人 ID**:") {
+		t.Fatalf("deleted_by_id is null, but deleter ID was rendered:\n%s", out)
+	}
+	if !strings.Contains(out, "**删除人**: 未知") {
+		t.Fatalf("missing fallback text for null deleter:\n%s", out)
+	}
+	if !strings.Contains(out, "**消息内容**: 待删除的聊天消息") {
+		t.Fatalf("missing message content:\n%s", out)
+	}
+}

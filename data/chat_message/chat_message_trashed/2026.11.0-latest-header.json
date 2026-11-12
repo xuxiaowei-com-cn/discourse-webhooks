@@ -1,0 +1,7 @@
+{
+  "UserAgent": "Discourse/2026.11.0-latest-5c954dc77fef0d7600e3a92be40acca3fab8d9e0; +https://www.discourse.org/",
+  "Instance": "https://www.xuxiaowei.com.cn",
+  "EventId": "31902",
+  "EventType": "chat_message",
+  "Event": "chat_message_trashed"
+}
