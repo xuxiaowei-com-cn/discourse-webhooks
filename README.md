@@ -74,6 +74,7 @@ make release
 | notification   | notification_created6                | ✅   | 通知创建             |
 | notification   | notification_created7                | ✅   | 通知创建             |
 | notification   | notification_created8                | ✅   | 通知创建             |
+| notification   | notification_created11               | ✅   | 通知创建             |
 | notification   | notification_created12               | ✅   | 通知创建             |
 | notification   | notification_created14               | ✅   | 通知创建             |
 | notification   | notification_created16               | ✅   | 通知创建             |

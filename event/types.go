@@ -23,6 +23,7 @@ const (
 	NotificationCreated6             Type = "notification_created6"
 	NotificationCreated7             Type = "notification_created7"
 	NotificationCreated8             Type = "notification_created8"
+	NotificationCreated11            Type = "notification_created11"
 	NotificationCreated12            Type = "notification_created12"
 	NotificationCreated14            Type = "notification_created14"
 	NotificationCreated16            Type = "notification_created16"
