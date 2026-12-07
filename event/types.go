@@ -68,6 +68,7 @@ const (
 	UserDestroyed                    Type = "user_destroyed"
 	UserLoggedIn                     Type = "user_logged_in"
 	UserLoggedOut                    Type = "user_logged_out"
+	UserUnsuspended                  Type = "user_unsuspended"
 	UserUpdated                      Type = "user_updated"
 	UserPromoted                     Type = "user_promoted"
 )

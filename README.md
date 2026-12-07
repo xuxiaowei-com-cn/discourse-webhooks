@@ -118,6 +118,7 @@ make release
 | user           | user_destroyed                       | ✅   | 用户删除             |
 | user           | user_logged_in                       | ✅   | 用户登录             |
 | user           | user_logged_out                      | ✅   | 用户退出             |
+| user           | user_unsuspended                     | ✅   | 用户解除禁言         |
 | user           | user_updated                         | ✅   | 用户更新             |
 | user_promoted  | user_promoted                        | ✅   | 用户晋升             |
 
