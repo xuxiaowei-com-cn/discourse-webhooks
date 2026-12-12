@@ -6,6 +6,7 @@ type Type string
 // Discourse 事件类型常量
 const (
 	AcceptedSolution                 Type = "accepted_solution"
+	Assigned                         Type = "assigned"
 	CalendarEventCreated             Type = "calendar_event_created"
 	CalendarEventUpdated             Type = "calendar_event_updated"
 	CategoryCreated                  Type = "category_created"
