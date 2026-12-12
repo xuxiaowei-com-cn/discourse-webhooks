@@ -57,6 +57,7 @@ make release
 |----------------|--------------------------------------|------|----------------------|
 | ping           | ping                                 | ✅   | 测试联通性           |
 | assign         | assigned                             | ✅   | 话题指派             |
+| assign         | unassigned                           | ✅   | 话题取消指派         |
 | solved         | accepted_solution                    | ✅   | 接受解决方案         |
 | calendar_event | calendar_event_created               | ✅   | 日历事件创建         |
 | calendar_event | calendar_event_updated               | ✅   | 日历事件更新         |

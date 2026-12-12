@@ -13,6 +13,18 @@ var TemplateMap = map[Type]string{
 **被指派人 ID**: {{.Data.assigned_to_id}}
 **被指派人链接**: [{{.Header.Instance}}/u/{{.Data.assigned_to_username}}]({{.Header.Instance}}/u/{{.Data.assigned_to_username}})
 `,
+	Unassigned: `# Discourse 话题取消指派 事件通知
+**实例地址**: [{{.Header.Instance}}]({{.Header.Instance}})
+**事件 ID**: {{.Header.EventId}}
+**事件类型**: {{.Header.Event}}
+**话题 ID**: {{.Data.topic_id}}
+**话题标题**: {{.Data.topic_title}}
+**话题链接**: [{{.Header.Instance}}/t/{{.Data.topic_id}}]({{.Header.Instance}}/t/{{.Data.topic_id}})
+**取消指派人 ID**: {{.Data.unassigned_by_id}}
+**取消指派人链接**: [{{.Header.Instance}}/u/{{.Data.unassigned_by_username}}]({{.Header.Instance}}/u/{{.Data.unassigned_by_username}})
+**被取消指派人 ID**: {{.Data.unassigned_to_id}}
+**被取消指派人链接**: [{{.Header.Instance}}/u/{{.Data.unassigned_to_username}}]({{.Header.Instance}}/u/{{.Data.unassigned_to_username}})
+`,
 	AcceptedSolution: `# Discourse 接受解决方案 事件通知
 **实例地址**: [{{.Header.Instance}}]({{.Header.Instance}})
 **事件 ID**: {{.Header.EventId}}

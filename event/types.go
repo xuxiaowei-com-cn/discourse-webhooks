@@ -59,6 +59,7 @@ const (
 	TopicPinnedGloballyStatusUpdated Type = "topic_pinned_globally_status_updated"
 	TopicRecovered                   Type = "topic_recovered"
 	TopicVisibleStatusUpdated        Type = "topic_visible_status_updated"
+	Unassigned                       Type = "unassigned"
 	UserAddedToGroup                 Type = "user_added_to_group"
 	UserApproved                     Type = "user_approved"
 	UserRemovedFromGroup             Type = "user_removed_from_group"
