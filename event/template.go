@@ -534,6 +534,24 @@ var TemplateMap = map[Type]string{
 **是否私聊频道**: {{.Data.data.is_direct_message_channel}}
 **提及者**: [{{.Header.Instance}}/u/{{.Data.data.mentioned_by_username}}]({{.Header.Instance}}/u/{{.Data.data.mentioned_by_username}})
 `,
+	NotificationCreated34: `# Discourse 通知创建 事件通知
+**实例地址**: [{{.Header.Instance}}]({{.Header.Instance}})
+**事件 ID**: {{.Header.EventId}}
+**事件类型**: {{.Header.Event}}
+**通知标题**: {{.Data.fancy_title}}
+**通知 ID**: {{.Data.id}}
+**通知类型**: {{.Data.notification_type}}
+**阅读状态**: {{.Data.read}}
+**高优先级**: {{.Data.high_priority}}
+**创建时间**: {{FormatTime .Data.created_at}}
+**帖子编号**: {{.Data.post_number}}
+**话题 ID**: {{.Data.topic_id}}
+**话题标题**: {{.Data.data.topic_title}}
+**话题链接**: [{{.Header.Instance}}/t/{{.Data.slug}}/{{.Data.topic_id}}]({{.Header.Instance}}/t/{{.Data.slug}}/{{.Data.topic_id}})
+**消息**: {{.Data.data.message}}
+**指派用户**: [{{.Header.Instance}}/u/{{.Data.data.display_username}}]({{.Header.Instance}}/u/{{.Data.data.display_username}})
+**指派 ID**: {{.Data.data.assignment_id}}
+`,
 	NotificationCreated37: `# Discourse 通知创建 事件通知
 **实例地址**: [{{.Header.Instance}}]({{.Header.Instance}})
 **事件 ID**: {{.Header.EventId}}
