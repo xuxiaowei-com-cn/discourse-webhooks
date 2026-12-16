@@ -15,6 +15,7 @@ const (
 	ChatMessageCreated               Type = "chat_message_created"
 	ChatMessageTrashed               Type = "chat_message_trashed"
 	GroupCreated                     Type = "group_created"
+	GroupDestroyed                   Type = "group_destroyed"
 	GroupUpdated                     Type = "group_updated"
 	NotificationCreated1             Type = "notification_created1"
 	NotificationCreated2             Type = "notification_created2"

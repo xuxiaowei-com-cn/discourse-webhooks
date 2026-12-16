@@ -1,0 +1,7 @@
+{
+  "UserAgent": "Discourse/2026.12.0-latest-1b874293fb3ff0436ae6167b4cea291196fe8e61; +https://www.discourse.org/",
+  "Instance": "https://www.xuxiaowei.com.cn",
+  "EventId": "36738",
+  "EventType": "group",
+  "Event": "group_destroyed"
+}

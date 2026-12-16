@@ -67,6 +67,7 @@ make release
 | chat_message   | chat_message_created                 | ✅   | 聊天消息创建         |
 | chat_message   | chat_message_trashed                 | ✅   | 聊天消息删除         |
 | group          | group_created                        | ✅   | 群组创建             |
+| group          | group_destroyed                      | ✅   | 群组删除             |
 | group          | group_updated                        | ✅   | 群组更新             |
 | notification   | notification_created1                | ✅   | 通知创建             |
 | notification   | notification_created2                | ✅   | 通知创建             |

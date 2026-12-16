@@ -1,0 +1,33 @@
+{
+  "group": {
+    "id": 42,
+    "automatic": false,
+    "name": "Google-Play",
+    "user_count": 25,
+    "mentionable_level": 0,
+    "messageable_level": 0,
+    "visibility_level": 0,
+    "primary_group": false,
+    "title": "",
+    "grant_trust_level": null,
+    "incoming_email": null,
+    "has_messages": false,
+    "flair_url": "fab-android",
+    "flair_bg_color": "",
+    "flair_color": "0088CC",
+    "bio_raw": "Google Play closed-testing",
+    "bio_cooked": "<p>Google Play closed-testing</p>",
+    "bio_excerpt": "Google Play closed-testing",
+    "public_admission": false,
+    "public_exit": false,
+    "allow_membership_requests": false,
+    "full_name": "",
+    "default_notification_level": 3,
+    "membership_request_template": "",
+    "members_visibility_level": 0,
+    "can_see_members": true,
+    "can_admin_group": true,
+    "can_edit_group": true,
+    "publish_read_state": false
+  }
+}
